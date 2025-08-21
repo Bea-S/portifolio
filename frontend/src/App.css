@@ -1,0 +1,80 @@
+/* Reset básico para posicionar conteúdo no topo */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+/* Container principal da página */
+.page-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 20px;
+  min-height: 100vh;
+  text-align: center;
+}
+
+/* Estilos para cards e elementos */
+.card {
+  padding: 1rem;
+  margin: 0.5rem 0;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  text-align: center;
+  width: 100%;
+  max-width: 600px;
+}
+
+/* Estilos para títulos */
+h1, h2, h3 {
+  margin: 0;
+  padding: 1rem 0;
+  text-align: center;
+  width: 100%;
+}
+
+/* Estilos para parágrafos */
+p {
+  margin: 0.5rem 0;
+  text-align: center;
+}
+
+/* Estilos para botões */
+button {
+  margin: 0.5rem;
+  text-align: center;
+}
+
+/* Estilos para links */
+a {
+  margin: 0.5rem;
+  text-align: center;
+}
+
+/* Centralizar todos os elementos filhos */
+.page-container > * {
+  text-align: center;
+  align-self: center;
+}
